@@ -1,0 +1,17 @@
+# 1. Naviguez vers le dossier du frontend
+cd /chemin/vers/votre/dossier/uniklink_frontend
+
+# 2. Initialisez le dépôt Git local
+git init
+
+# 3. Ajoutez tous les fichiers
+git add .
+
+# 4. Créez le premier commit
+git commit -m "Initial commit: UnikLink Frontend (React/Vite) with Firebase Hosting config"
+
+# 5. Liez le dépôt local au dépôt distant (remplacez [URL_DEPOT_FRONTEND])
+git remote add origin [URL_DEPOT_FRONTEND]
+
+# 6. Poussez le code vers GitHub
+git push -u origin master
